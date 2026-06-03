@@ -3,143 +3,415 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>BuildOra — Simple Web & Branding</title>
-  <link rel="stylesheet" href="buildorab.css">
-  <meta name="description" content="BuildOra — simple, clear web & branding services. Mobile-first redesign.">
+  <title>BuildOra — Build. Learn. Connect. Grow.</title>
+  <meta name="description" content="The all-in-one platform empowering entrepreneurs, creators, and professionals to launch and scale businesses globally.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="#">BuildOra</a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-      <nav id="nav" class="site-nav">
-        <a href="#services">Services</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
+
+  <!-- NAV -->
+  <header class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Build<span>Ora</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active">Platform</a>
+        <a href="experts.html" class="nav-link">Experts</a>
+        <a href="community.html" class="nav-link">Community</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
       </nav>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">☽</span>
+        </button>
+        <a href="pricing.html" class="btn btn-ghost btn-sm">Sign In</a>
+        <a href="pricing.html" class="btn btn-primary btn-sm">Get Started</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+      </div>
       <div class="container">
-        <h1>We build clear websites that convert.</h1>
-        <p class="lead">Mobile-first design, fast performance, and friendly support — launch your presence today.</p>
-        <div class="cta-row">
-          <a class="btn primary" href="#contact">Get Started</a>
-          <a class="btn ghost" href="#services">See Services</a>
+        <div class="hero-pill">
+          <span class="pill-dot"></span>
+          ✦ The Future of Entrepreneurship — Now Live
+        </div>
+        <h1 class="hero-title">
+          <span class="line-1">Build.</span>
+          <span class="line-2">Learn.</span>
+          <span class="line-accent">Connect. Grow.</span>
+        </h1>
+        <p class="hero-sub">The all-in-one platform empowering entrepreneurs, creators, and skilled professionals to launch and scale businesses — anywhere in the world.</p>
+        <div class="hero-cta">
+          <a href="pricing.html" class="btn btn-primary btn-lg">Start for Free</a>
+          <a href="dashboard.html" class="btn btn-ghost btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            See a Demo
+          </a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="avatars">
+            <div class="av" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">AM</div>
+            <div class="av" style="background:linear-gradient(135deg,#f97316,#ef4444)">JC</div>
+            <div class="av" style="background:linear-gradient(135deg,#10b981,#0d9488)">SL</div>
+            <div class="av" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">RO</div>
+          </div>
+          <p>Trusted by <strong>84,000+</strong> builders in 140+ countries</p>
         </div>
       </div>
     </section>
 
-    <section id="services" class="section">
+    <!-- STATS -->
+    <section class="stats-section">
       <div class="container">
-        <h2>Services</h2>
-        <p class="section-intro">We create modern, responsive websites and strong brand identities that help your business stand out and grow.</p>
-        <div class="service-cards">
-          <article class="service">
-            <img src="img/service1.jpg" data-src="https://lh3.googleusercontent.com/sitesv/AA5AbUD0qtCnl8QGsoQpJ4gkfKA31TJ_V6xXUcHimlXWhDcfCUerxN2pYZGCAnMnVk0qDF6kucQnS49DtsECpGDonngo-LKEzqKhQH47RpM9yIjQ9z_IqCTPW3hBfc49bOOnxo3Ky8QpN6SENPAWHgJT7DVqTFCUk69LHgJqf9yS3qaTIhCGDX92m7PeubjbT57nzJlq6bvYYgk_-kTf7EAAWLHW4pOS8z7nWbVHLUs=w640" alt="Website building" loading="lazy">
-            <h3>Website Building</h3>
-            <p>Modern, responsive, high-converting sites built with mobile users in mind.</p>
-          </article>
-          <article class="service">
-            <img src="img/service2.jpg" data-src="https://lh3.googleusercontent.com/sitesv/AA5AbUAvj0mdTRqeT3kBhZrR9Pg5_PAsD_G2itn9GKdMap_2xzhkamX5_nKSTCsBKwL810DxglW5t5-u_7NNpp7rRngnVFt6c7L7l-4Jepqwn3IVyluEHI0ufZ_pZD26OR3K1LqSDCCckfW_9ioVD3tNeBD-Ri2ltIJvwYhBcfT2KsvqEEPrSGeF_oleh1N4bYAeokIbdwkz5F9U7xqyQsG5SCbF7fxPCK28yTidI08=w640" alt="Branding" loading="lazy">
-            <h3>Branding</h3>
-            <p>Logo design and visual systems that make your business look professional and memorable.</p>
-          </article>
-          <article class="service">
-            <img src="img/service3.jpg" data-src="https://lh3.googleusercontent.com/sitesv/AA5AbUC_qKZacITfwsbTqU14kWw2OwgVwxUEwcjn0iOrF4PrB5bNJnYb7kN0vGqtutgKYuldNRI9HeDxqLcG8iB7PTQvrMvlY6onfRTcIrt7Q6XlBI-M1ZOpuV3ua_loyT5T53fW025hfXO2e8jrOlyT5tTHnrdWRhWBD29zRq-fj3T7YxlsviBmwTqFGmbgwNJ9VahQVXHHn9THA-cSjxOQkidUMvX3owEQM_6QkZc=w640" alt="Strategy" loading="lazy">
-            <h3>Growth Strategy</h3>
-            <p>Smart digital strategies and ad campaigns to attract the right customers.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="section muted">
-      <div class="container">
-        <h2>Pricing</h2>
-        <p class="section-intro">Starter, Growth, and Premium packages — pick what fits your stage and start with a short onboarding form.</p>
-        <div class="prices">
-          <div class="card">
-            <div class="price">Starter</div>
-            <p class="card-title">Essentials — from $199</p>
-            <ul>
-              <li>Single landing page (mobile-first)</li>
-              <li>Basic SEO & performance</li>
-              <li>Start: <a class="btn small" href="https://forms.gle/LqrrVQHkKJa1JpxM8">Order</a></li>
-            </ul>
+        <div class="stats-row">
+          <div class="stat-item">
+            <div class="stat-num">84K+</div>
+            <div class="stat-label">Active Businesses</div>
           </div>
-          <div class="card">
-            <div class="price">Growth</div>
-            <p class="card-title">Scale — from $599</p>
-            <ul>
-              <li>3–5 page website</li>
-              <li>Branding and ad setup</li>
-              <li>Start: <a class="btn small" href="https://forms.gle/LqrrVQHkKJa1JpxM8">Order</a></li>
-            </ul>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-num">$2.4B</div>
+            <div class="stat-label">Revenue Generated</div>
           </div>
-          <div class="card">
-            <div class="price">Premium</div>
-            <p class="card-title">Launch — custom</p>
-            <ul>
-              <li>Full site, payments, and marketing</li>
-              <li>Ongoing optimisation & support</li>
-              <li>Start: <a class="btn small" href="https://forms.gle/LqrrVQHkKJa1JpxM8">Order</a></li>
-            </ul>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-num">3,200+</div>
+            <div class="stat-label">Verified Experts</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-num">140+</div>
+            <div class="stat-label">Countries Served</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section">
+    <!-- VALUE PROPS -->
+    <section class="section features-section">
       <div class="container">
-        <h2>Contact</h2>
-        <p class="section-intro">Ready to get started? Fill the quick order form or message us directly.</p>
-        <div class="contact-grid">
-          <div>
-            <p><strong>WhatsApp</strong>: <a href="https://wa.me/2349076880251">+234 907 688 0251</a></p>
-            <p><strong>Email</strong>: <a href="mailto:hello@buildora.example">hello@buildora.example</a></p>
-            <p class="socials">
-              <a href="https://www.instagram.com/buildora_67">Instagram</a>
-              <a href="https://www.facebook.com/profile.php?id=61590379353956">Facebook</a>
-              <a href="#">TikTok</a>
-            </p>
+        <div class="section-header">
+          <div class="section-eyebrow">Platform Modules</div>
+          <h2 class="section-title">Everything you need to succeed</h2>
+          <p class="section-sub">One ecosystem. Infinite possibilities for growth.</p>
+        </div>
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-icon feat-icon--indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Online Store Builder</h3>
+            <p>Launch a stunning storefront in minutes. Manage products, orders, payments, and customers — all in one place.</p>
+            <a href="pricing.html" class="feat-link">Start building →</a>
           </div>
-          <div>
-            <img src="img/contact.jpg" data-src="https://lh3.googleusercontent.com/sitesv/AA5AbUCbiaq5JXmS24wLyzCih4V5L3lIP8_xL9bM5yaLlmVh84_nBbWsd_vv_8mv_n-X63ExEC0WEXbNzrfk2_7wLZXjRvgjVsMGthx6T_Ou13bxoxrj29HM1zv6X9WQXQtruJLBddlE6DY0r8R59tHZ_sQ3pdKzULUP2qO277TmncvExhynD2Oq_H9oxRAJ_fEltYM6WDSJQBgiGkgWIoYbwMrCSsDOx91LEOc7Lqg=w640" alt="Contact buildora" loading="lazy">
+          <div class="feat-card">
+            <div class="feat-icon feat-icon--violet">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Smart Analytics</h3>
+            <p>Real-time insights into revenue, customers, and growth trends. Make data-driven decisions with confidence.</p>
+            <a href="dashboard.html" class="feat-link">View dashboard →</a>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon feat-icon--emerald">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>Empowerment Hub</h3>
+            <p>Access expert mentorship, live workshops, and skill-development pathways tailored to your stage and goals.</p>
+            <a href="experts.html" class="feat-link">Explore hub →</a>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon feat-icon--orange">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Expert Marketplace</h3>
+            <p>Book sessions with verified professionals. Get advice from people who've built exactly what you're building.</p>
+            <a href="experts.html" class="feat-link">Find experts →</a>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon feat-icon--rose">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Community System</h3>
+            <p>Join industry communities, share wins, collaborate, and network with ambitious builders like you.</p>
+            <a href="community.html" class="feat-link">Join community →</a>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon feat-icon--cyan">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h3>Marketing Tools</h3>
+            <p>Built-in email campaigns, SEO optimization, and ad integrations to attract and retain your ideal customers.</p>
+            <a href="pricing.html" class="feat-link">See features →</a>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- PRODUCT SHOWCASE -->
+    <section class="section showcase-section">
+      <div class="container">
+        <div class="showcase-inner">
+          <div class="showcase-text">
+            <div class="section-eyebrow">Business Hub</div>
+            <h2 class="section-title">Your command center for everything</h2>
+            <p class="section-sub">One unified dashboard to manage your store, track revenue, connect with experts, and monitor your growth — all in real time.</p>
+            <ul class="check-list">
+              <li>Live revenue & order tracking</li>
+              <li>Customer management & CRM</li>
+              <li>Marketing campaign tools</li>
+              <li>Integrated payment processing</li>
+              <li>Mobile-optimized storefront</li>
+            </ul>
+            <a href="dashboard.html" class="btn btn-primary">Explore Dashboard</a>
+          </div>
+          <div class="showcase-visual">
+            <div class="dashboard-preview">
+              <div class="dp-header">
+                <div class="dp-title">Dashboard</div>
+                <div class="dp-subtitle">Good morning, Aisha ☀️</div>
+              </div>
+              <div class="dp-metrics">
+                <div class="dp-metric">
+                  <div class="dp-val">$12,840</div>
+                  <div class="dp-lbl">Revenue</div>
+                  <div class="dp-trend up">↑ 18.4%</div>
+                </div>
+                <div class="dp-metric">
+                  <div class="dp-val">284</div>
+                  <div class="dp-lbl">Orders</div>
+                  <div class="dp-trend up">↑ 31</div>
+                </div>
+                <div class="dp-metric">
+                  <div class="dp-val">1.4K</div>
+                  <div class="dp-lbl">Visitors</div>
+                  <div class="dp-trend up">↑ 8.2%</div>
+                </div>
+              </div>
+              <div class="dp-chart">
+                <div class="dp-bar" style="height:45%"><span>J</span></div>
+                <div class="dp-bar" style="height:52%"><span>F</span></div>
+                <div class="dp-bar" style="height:61%"><span>M</span></div>
+                <div class="dp-bar" style="height:70%"><span>A</span></div>
+                <div class="dp-bar" style="height:82%"><span>M</span></div>
+                <div class="dp-bar dp-bar--active" style="height:100%"><span>J</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTS PREVIEW -->
+    <section class="section experts-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Expert Marketplace</div>
+          <h2 class="section-title">Meet your growth partners</h2>
+          <p class="section-sub">Verified professionals ready to accelerate your success.</p>
+        </div>
+        <div class="experts-grid">
+          <div class="expert-card">
+            <div class="expert-avatar" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">AM</div>
+            <div class="expert-verified">✓ Verified</div>
+            <h4>Amara Mensah</h4>
+            <p class="expert-role">E-commerce Strategist</p>
+            <div class="expert-stars">★★★★★ <span>4.9</span> · 186 reviews</div>
+            <div class="expert-badges">
+              <span class="badge badge--indigo">Shopify</span>
+              <span class="badge badge--violet">Growth</span>
+              <span class="badge badge--emerald">DTC</span>
+            </div>
+            <a href="experts.html" class="btn btn-outline btn-sm" style="width:100%;margin-top:14px;text-align:center">Book Session</a>
+          </div>
+          <div class="expert-card">
+            <div class="expert-avatar" style="background:linear-gradient(135deg,#f97316,#ef4444)">JC</div>
+            <div class="expert-verified">✓ Verified</div>
+            <h4>James Chen</h4>
+            <p class="expert-role">Brand & Design Expert</p>
+            <div class="expert-stars">★★★★★ <span>4.8</span> · 214 reviews</div>
+            <div class="expert-badges">
+              <span class="badge badge--orange">Branding</span>
+              <span class="badge badge--rose">UX</span>
+            </div>
+            <a href="experts.html" class="btn btn-outline btn-sm" style="width:100%;margin-top:14px;text-align:center">Book Session</a>
+          </div>
+          <div class="expert-card expert-card--featured">
+            <div class="expert-avatar" style="background:linear-gradient(135deg,#10b981,#0d9488)">SL</div>
+            <div class="expert-verified">✓ Top Expert</div>
+            <h4>Sofia Larsson</h4>
+            <p class="expert-role">Startup Mentor</p>
+            <div class="expert-stars">★★★★★ <span>5.0</span> · 321 reviews</div>
+            <div class="expert-badges">
+              <span class="badge badge--emerald">Funding</span>
+              <span class="badge badge--cyan">Scale</span>
+              <span class="badge badge--indigo">VC</span>
+            </div>
+            <a href="experts.html" class="btn btn-primary btn-sm" style="width:100%;margin-top:14px;text-align:center">Book Session</a>
+          </div>
+          <div class="expert-card">
+            <div class="expert-avatar" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">RO</div>
+            <div class="expert-verified">✓ Verified</div>
+            <h4>Ravi Okonkwo</h4>
+            <p class="expert-role">Marketing Director</p>
+            <div class="expert-stars">★★★★☆ <span>4.7</span> · 98 reviews</div>
+            <div class="expert-badges">
+              <span class="badge badge--violet">SEO</span>
+              <span class="badge badge--rose">Paid Ads</span>
+            </div>
+            <a href="experts.html" class="btn btn-outline btn-sm" style="width:100%;margin-top:14px;text-align:center">Book Session</a>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:36px">
+          <a href="experts.html" class="btn btn-ghost btn-lg">Browse all 3,200+ experts →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Success Stories</div>
+          <h2 class="section-title">Built with BuildOra</h2>
+          <p class="section-sub">Real stories from real entrepreneurs.</p>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"BuildOra transformed how I run my business. I went from zero to $40K in revenue in six months using their tools and mentorship sessions."</p>
+            <div class="testi-author">
+              <div class="testi-av" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">NK</div>
+              <div>
+                <div class="testi-name">Nkechi Adeyemi</div>
+                <div class="testi-loc">Lagos, Nigeria · Grower Plan</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card testi-card--featured">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The expert marketplace alone is worth the subscription. Three sessions with a branding expert and my entire business identity was transformed."</p>
+            <div class="testi-author">
+              <div class="testi-av" style="background:linear-gradient(135deg,#f97316,#ef4444)">MP</div>
+              <div>
+                <div class="testi-name">Marco Pellegrini</div>
+                <div class="testi-loc">Milan, Italy · Premium Plan</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"As a freelancer I needed one place to manage everything. BuildOra gave me a store, community, and a mentor — all in one subscription."</p>
+            <div class="testi-author">
+              <div class="testi-av" style="background:linear-gradient(135deg,#10b981,#0d9488)">AC</div>
+              <div>
+                <div class="testi-name">Aisha Carpenter</div>
+                <div class="testi-loc">Toronto, Canada · Grower Plan</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div class="orb orb-cta-1"></div>
+          <div class="orb orb-cta-2"></div>
+          <div class="hero-pill">✦ Join 84,000+ entrepreneurs worldwide</div>
+          <h2>You're not just subscribing<br>to a tool.</h2>
+          <p>You're joining a network designed to help you build, learn, connect, and grow — wherever you are in the world.</p>
+          <div class="hero-cta">
+            <a href="pricing.html" class="btn btn-primary btn-lg">Choose Your Plan</a>
+            <a href="community.html" class="btn btn-ghost btn-lg">Explore Community</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="site-footer">
-    <div class="container">© 2026 Build Ora — Simple web. All rights reserved.</div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">Build<span>Ora</span></div>
+          <p>The all-in-one platform empowering entrepreneurs and creators to build, learn, connect, and grow.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/buildora_67" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61590379353956" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/2349076880251" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="experts.html">Expert Marketplace</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="https://wa.me/2349076880251">WhatsApp</a></li>
+            <li><a href="mailto:hello@buildora.example">Email Us</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BuildOra. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
   </footer>
 
-  <script>
-  // small nav toggle (no heavy libs)
-  (function(){
-    const btn = document.querySelector('.nav-toggle');
-    const nav = document.getElementById('nav');
-    btn.addEventListener('click', ()=>{
-      const open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open);
-    });
-  })();
-  // image fallback: if local image missing, load remote from data-src
-  (function(){
-    document.querySelectorAll('img[data-src]').forEach(img=>{
-      // if image fails to load (local missing), use remote URL
-      img.addEventListener('error', function handler(){
-        if (img.dataset && img.dataset.src && img.src !== img.dataset.src) {
-          img.removeEventListener('error', handler);
-          img.src = img.dataset.src;
-        }
-      });
-    });
-  })();
-  </script>
+  <script src="js/global.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>
