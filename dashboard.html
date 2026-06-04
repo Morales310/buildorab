@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard — BuildOra</title>
+  <meta name="description" content="Your BuildOra command center. Track revenue, manage your store, and connect with experts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <!-- moved animations JS to js/animations.js -->
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="js/animations.js" defer></script>
+
+</head>
+<body>
+
+  <header class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Build<span>Ora</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html"     class="nav-link">Platform</a>
+        <a href="experts.html"   class="nav-link">Experts</a>
+        <a href="community.html" class="nav-link">Community</a>
+        <a href="pricing.html"   class="nav-link">Pricing</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" data-theme-toggle aria-label="Toggle theme">
+          <span class="toggle-track"><span class="toggle-thumb"></span></span>
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">☽</span>
+        </button>
+        <a href="account.html" class="btn btn-ghost btn-sm">My Account</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">AC</div>
+        <div>
+          <div class="sidebar-name">Aisha Carpenter</div>
+          <span class="sidebar-plan">Grower Plan</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-section-label">Business Hub</div>
+        <a href="dashboard.html" class="sidebar-link active">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          Dashboard
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          My Store
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          Products
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Analytics
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+          Customers
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Marketing
+        </a>
+
+        <div class="sidebar-section-label">Empowerment</div>
+        <a href="experts.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Find Experts
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          My Sessions
+        </a>
+        <a href="#" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Learning
+        </a>
+
+        <div class="sidebar-section-label">Community</div>
+        <a href="community.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Community
+        </a>
+
+        <div class="sidebar-section-label">Account</div>
+        <a href="account.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          Settings
+        </a>
+      </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-content">
+      <div class="page-header">
+        <div class="page-header-left">
+          <h1>Good morning, Aisha ☀️</h1>
+          <p>Here's what's happening with your business today.</p>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <span style="font-size:12px; color:var(--text-muted); background:var(--bg-secondary); border:1px solid var(--border); border-radius:8px; padding:6px 12px;">June 4, 2026</span>
+          <a href="pricing.html" class="btn btn-primary btn-sm">↑ Upgrade Plan</a>
+        </div>
+      </div>
+
+      <!-- METRICS -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-label">Total Revenue</div>
+          <div class="metric-value" data-count="12840" data-prefix="$">$0</div>
+          <div class="metric-trend up">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+            +18.4% this month
+          </div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Orders Received</div>
+          <div class="metric-value" data-count="284">0</div>
+          <div class="metric-trend up">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+            +31 this week
+          </div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Store Visitors</div>
+          <div class="metric-value" data-count="1420">0</div>
+          <div class="metric-trend up">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+            +8.2% vs last week
+          </div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Upcoming Sessions</div>
+          <div class="metric-value">3</div>
+          <div class="metric-trend neutral">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Next: Tomorrow 2pm
+          </div>
+        </div>
+      </div>
+
+      <!-- PANELS ROW 1 -->
+      <div class="dash-panels">
+        <!-- Revenue Chart -->
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Revenue by Month</span>
+            <span class="panel-action">View full report →</span>
+          </div>
+          <div class="bar-chart">
+            <div class="bar-row">
+              <span class="bar-month">Jan</span>
+              <div class="bar-track"><div class="bar-fill" style="width:0%" data-width="45%"></div></div>
+              <span class="bar-amount">$5.8K</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-month">Feb</span>
+              <div class="bar-track"><div class="bar-fill" style="width:0%" data-width="52%"></div></div>
+              <span class="bar-amount">$6.7K</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-month">Mar</span>
+              <div class="bar-track"><div class="bar-fill" style="width:0%" data-width="61%"></div></div>
+              <span class="bar-amount">$7.8K</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-month">Apr</span>
+              <div class="bar-track"><div class="bar-fill" style="width:0%" data-width="70%"></div></div>
+              <span class="bar-amount">$9.0K</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-month">May</span>
+              <div class="bar-track"><div class="bar-fill" style="width:0%" data-width="82%"></div></div>
+              <span class="bar-amount">$10.5K</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-month">Jun</span>
+              <div class="bar-track"><div class="bar-fill" style="width:0%" data-width="100%" data-accent="true"></div></div>
+              <span class="bar-amount">$12.8K</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upcoming Sessions -->
+        <div class="panel">
+          <div class="panel-header">
+            <span class="panel-title">Upcoming Sessions</span>
+            <a href="experts.html" class="panel-action">Book more →</a>
+          </div>
+          <div class="session-list">
+            <div class="session-item">
+              <div class="session-avatar" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">AM</div>
+              <div class="session-info">
+                <div class="session-name">Amara Mensah</div>
+                <div class="session-role">E-commerce Strategy</div>
+              </div>
+              <span class="session-time">Tmr 2pm</span>
+            </div>
+            <div class="session-item">
+              <div class="session-avatar" style="background:linear-gradient(135deg,#10b981,#0d9488)">SL</div>
+              <div class="session-info">
+                <div class="session-name">Sofia Larsson</div>
+                <div class="session-role">Funding Strategy</div>
+              </div>
+              <span class="session-time">Fri 11am</span>
+            </div>
+            <div class="session-item">
+              <div class="session-avatar" style="background:linear-gradient(135deg,#f97316,#ef4444)">JC</div>
+              <div class="session-info">
+                <div class="session-name">James Chen</div>
+                <div class="session-role">Brand Refresh</div>
+              </div>
+              <span class="session-time">Mon 3pm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIVITY FEED -->
+      <div class="panel activity-panel" style="margin-bottom:24px;">
+        <div class="panel-header">
+          <span class="panel-title">Recent Activity</span>
+          <span class="panel-action">View all →</span>
+        </div>
+        <div class="activity-grid">
+          <div class="activity-item">
+            <div class="act-dot" style="background:#10b981"></div>
+            <div>
+              <div class="act-text">New order from <strong>Fatima A.</strong> — Handmade Bag Set</div>
+              <div class="act-time">2 minutes ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-dot" style="background:#4f46e5"></div>
+            <div>
+              <div class="act-text">Mentor session confirmed with <strong>Amara Mensah</strong></div>
+              <div class="act-time">15 minutes ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-dot" style="background:#f97316"></div>
+            <div>
+              <div class="act-text">Your store reached <strong>1,400 visitors</strong> this month</div>
+              <div class="act-time">1 hour ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-dot" style="background:#8b5cf6"></div>
+            <div>
+              <div class="act-text">Community post got <strong>48 likes</strong> in the Creators group</div>
+              <div class="act-time">3 hours ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-dot" style="background:#10b981"></div>
+            <div>
+              <div class="act-text">New order from <strong>Kwame O.</strong> — Digital Planner Bundle</div>
+              <div class="act-time">4 hours ago</div>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="act-dot" style="background:#f59e0b"></div>
+            <div>
+              <div class="act-text">New review posted: <strong>5 stars</strong> from Chidi N.</div>
+              <div class="act-time">Yesterday at 6pm</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUICK ACTIONS -->
+      <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:14px;">
+        <a href="#" class="panel" style="text-align:center; cursor:pointer; text-decoration:none; transition:transform 0.2s; display:flex; flex-direction:column; align-items:center; gap:10px; padding:22px 16px;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(79,70,229,0.10);display:flex;align-items:center;justify-content:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--text)">Add Product</span>
+        </a>
+        <a href="experts.html" class="panel" style="text-align:center; cursor:pointer; text-decoration:none; transition:transform 0.2s; display:flex; flex-direction:column; align-items:center; gap:10px; padding:22px 16px;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(16,185,129,0.10);display:flex;align-items:center;justify-content:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--text)">Book Expert</span>
+        </a>
+        <a href="community.html" class="panel" style="text-align:center; cursor:pointer; text-decoration:none; transition:transform 0.2s; display:flex; flex-direction:column; align-items:center; gap:10px; padding:22px 16px;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(249,115,22,0.10);display:flex;align-items:center;justify-content:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--warm)" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--text)">Community</span>
+        </a>
+        <a href="account.html" class="panel" style="text-align:center; cursor:pointer; text-decoration:none; transition:transform 0.2s; display:flex; flex-direction:column; align-items:center; gap:10px; padding:22px 16px;">
+          <div style="width:44px;height:44px;border-radius:12px;background:rgba(139,92,246,0.10);display:flex;align-items:center;justify-content:center;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <span style="font-size:13px;font-weight:600;color:var(--text)">My Account</span>
+        </a>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/global.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

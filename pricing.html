@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pricing — BuildOra</title>
+  <meta name="description" content="Simple, transparent pricing. Start free and scale as you grow. Cancel anytime.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pricing.css">
+</head>
+<body>
+
+  <header class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Build<span>Ora</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Platform</a>
+        <a href="experts.html" class="nav-link">Experts</a>
+        <a href="community.html" class="nav-link">Community</a>
+        <a href="pricing.html" class="nav-link active">Pricing</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" data-theme-toggle aria-label="Toggle theme">
+          <span class="toggle-track"><span class="toggle-thumb"></span></span>
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">☽</span>
+        </button>
+        <a href="dashboard.html" class="btn btn-ghost btn-sm">Sign In</a>
+        <a href="#plans" class="btn btn-primary btn-sm">Get Started</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="pricing-hero">
+      <div class="container">
+        <div class="section-eyebrow">Membership Plans</div>
+        <h1>Simple, transparent pricing</h1>
+        <p>Start free. Scale as you grow. Cancel anytime. No hidden fees.</p>
+
+        <!-- Billing Toggle -->
+        <div class="billing-switch" id="billingSwitch">
+          <span class="billing-label active" id="lblMonthly">Monthly</span>
+          <button class="toggle-billing" id="billingToggle" aria-label="Toggle billing period">
+            <span class="billing-thumb" id="billingThumb"></span>
+          </button>
+          <span class="billing-label" id="lblAnnual">Annual</span>
+          <span class="save-pill" id="savePill" style="display:none">Save 30%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="pricing-section" id="plans">
+      <div class="container">
+        <div class="pricing-grid">
+
+          <!-- STARTER -->
+          <div class="plan-card">
+            <div class="plan-tier">Starter</div>
+            <div class="plan-price">
+              <sup>$</sup>
+              <span class="amount" id="price-starter">19</span>
+              <sub>/mo</sub>
+            </div>
+            <div class="plan-annual" id="annual-starter"></div>
+            <p class="plan-tagline">For beginners, students, and new entrepreneurs taking their first steps.</p>
+            <ul class="plan-features">
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Basic website & store creation</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Up to 20 product listings</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Basic analytics dashboard</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Community access</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Beginner learning resources</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Limited mentor discovery</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Standard support</li>
+              <li class="plan-feature"><span class="feat-check no">—</span> Marketing tools</li>
+              <li class="plan-feature"><span class="feat-check no">—</span> Expert marketplace & booking</li>
+              <li class="plan-feature"><span class="feat-check no">—</span> Team collaboration</li>
+            </ul>
+            <button class="plan-cta outline-btn" onclick="window.location.href='dashboard.html'">Start for Free</button>
+          </div>
+
+          <!-- GROWER (featured) -->
+          <div class="plan-card featured">
+            <div class="popular-tag">★ Most Popular</div>
+            <div class="plan-tier">Grower</div>
+            <div class="plan-price">
+              <sup>$</sup>
+              <span class="amount" id="price-grower">49</span>
+              <sub>/mo</sub>
+            </div>
+            <div class="plan-annual" id="annual-grower"></div>
+            <p class="plan-tagline">For growing businesses, professional creators, and active freelancers.</p>
+            <ul class="plan-features">
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Everything in Starter</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Unlimited product listings</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Advanced analytics & reports</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Full marketing tools suite</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Mentor booking access</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Expert marketplace access</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Team collaboration (5 seats)</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Enhanced community features</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Priority support</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Extra storage & customization</li>
+            </ul>
+            <button class="plan-cta primary-btn" onclick="window.location.href='dashboard.html'">Start Grower Plan</button>
+          </div>
+
+          <!-- PREMIUM -->
+          <div class="plan-card">
+            <div class="plan-tier">Premium</div>
+            <div class="plan-price">
+              <sup>$</sup>
+              <span class="amount" id="price-premium">99</span>
+              <sub>/mo</sub>
+            </div>
+            <div class="plan-annual" id="annual-premium"></div>
+            <p class="plan-tagline">For established businesses, agencies, and high-performing entrepreneurs.</p>
+            <ul class="plan-features">
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Everything in Grower</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Premium mentorship access</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Advanced automation tools</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Custom branding capabilities</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Priority expert matching</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Business intelligence suite</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Unlimited team seats</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Dedicated support manager</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> VIP networking & events</li>
+              <li class="plan-feature included"><span class="feat-check yes">✓</span> Early access to new features</li>
+            </ul>
+            <button class="plan-cta outline-btn" onclick="window.location.href='dashboard.html'">Go Premium</button>
+          </div>
+
+        </div>
+
+        <!-- TRUST STRIP -->
+        <div style="text-align:center; padding:0 0 60px; display:flex; gap:32px; justify-content:center; flex-wrap:wrap;">
+          <span style="font-size:13px; color:var(--text-muted); display:flex; align-items:center; gap:6px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Secure payments via Stripe
+          </span>
+          <span style="font-size:13px; color:var(--text-muted); display:flex; align-items:center; gap:6px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            Cancel anytime
+          </span>
+          <span style="font-size:13px; color:var(--text-muted); display:flex; align-items:center; gap:6px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            14-day free trial
+          </span>
+          <span style="font-size:13px; color:var(--text-muted); display:flex; align-items:center; gap:6px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            84,000+ businesses trust BuildOra
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="compare-section">
+      <div class="container">
+        <h2 class="section-title">Full feature comparison</h2>
+        <p class="section-sub" style="margin:0 0 32px">See exactly what's included in every plan.</p>
+        <div class="comp-table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr>
+                <th style="width:40%">Feature</th>
+                <th>Starter</th>
+                <th class="featured-col">Grower</th>
+                <th>Premium</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="cat-row"><td colspan="4">Store & Business</td></tr>
+              <tr><td class="feat-col">Website & store builder</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Product listings</td><td>Up to 20</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><td class="feat-col">Order management</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Payment integrations</td><td>Basic</td><td>Advanced</td><td>Advanced + custom</td></tr>
+              <tr><td class="feat-col">Custom domain</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Custom branding</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+              <tr class="cat-row"><td colspan="4">Analytics & Marketing</td></tr>
+              <tr><td class="feat-col">Analytics dashboard</td><td>Basic</td><td>Advanced</td><td>Business Intelligence</td></tr>
+              <tr><td class="feat-col">Marketing tools</td><td class="check-no">—</td><td class="check-yes">✓</td><td>Advanced + Automation</td></tr>
+              <tr><td class="feat-col">Email campaigns</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">SEO tools</td><td>Basic</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Advanced automation</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+              <tr class="cat-row"><td colspan="4">Empowerment Hub</td></tr>
+              <tr><td class="feat-col">Learning resources</td><td>Beginner</td><td>Full library</td><td>Full + Premium</td></tr>
+              <tr><td class="feat-col">Mentor discovery</td><td>Limited</td><td class="check-yes">✓</td><td>Priority matching</td></tr>
+              <tr><td class="feat-col">Mentor booking</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Expert marketplace</td><td class="check-no">—</td><td class="check-yes">✓</td><td>Priority access</td></tr>
+              <tr><td class="feat-col">Live workshops</td><td class="check-no">—</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Premium mentorship</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+              <tr class="cat-row"><td colspan="4">Community & Networking</td></tr>
+              <tr><td class="feat-col">Community access</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td>VIP + Exclusive</td></tr>
+              <tr><td class="feat-col">Discussion groups</td><td class="check-yes">✓</td><td class="check-yes">✓</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">VIP networking events</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+              <tr><td class="feat-col">Exclusive community groups</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+              <tr class="cat-row"><td colspan="4">Team & Support</td></tr>
+              <tr><td class="feat-col">Team collaboration</td><td class="check-no">—</td><td>5 seats</td><td>Unlimited</td></tr>
+              <tr><td class="feat-col">Storage</td><td>5 GB</td><td>20 GB</td><td>Unlimited</td></tr>
+              <tr><td class="feat-col">Support</td><td>Standard</td><td>Priority</td><td>Dedicated manager</td></tr>
+              <tr><td class="feat-col">Early feature access</td><td class="check-no">—</td><td class="check-no">—</td><td class="check-yes">✓</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q">Can I switch plans at any time? <span class="faq-icon">+</span></button>
+            <div class="faq-a">Yes — you can upgrade or downgrade your plan at any time from your Account dashboard. Upgrades take effect immediately, and you'll only be charged the prorated difference. Downgrades take effect at the start of your next billing cycle.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Is there a free trial? <span class="faq-icon">+</span></button>
+            <div class="faq-a">Every plan includes a 14-day free trial — no credit card required. You'll have full access to all features in your chosen plan, and you can cancel before the trial ends with no charge.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How does annual billing work? <span class="faq-icon">+</span></button>
+            <div class="faq-a">When you choose annual billing, you pay for 12 months upfront and save 30% compared to monthly pricing. Your subscription renews automatically each year unless you cancel.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">What payment methods are accepted? <span class="faq-icon">+</span></button>
+            <div class="faq-a">We accept all major credit and debit cards (Visa, Mastercard, Amex), PayPal, and bank transfers for Premium plans. All payments are securely processed via Stripe with bank-level encryption.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Can I add team members to my plan? <span class="faq-icon">+</span></button>
+            <div class="faq-a">Team collaboration is available on the Grower plan (up to 5 seats) and Premium plan (unlimited seats). Each team member gets their own login with role-based permissions you fully control.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">What happens to my store if I cancel? <span class="faq-icon">+</span></button>
+            <div class="faq-a">If you cancel, your store data is retained for 90 days, giving you ample time to export everything. We'll send you reminders before any data is deleted, and reactivating is as simple as choosing a plan again.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="section" style="padding-top:0; padding-bottom:80px;">
+      <div class="container">
+        <div class="cta-box" style="position:relative; overflow:hidden; background:var(--bg-secondary); border:1px solid var(--border); border-radius:28px; padding:72px 48px; text-align:center;">
+          <div style="position:absolute; top:-80px; right:-60px; width:360px; height:360px; border-radius:50%; background:radial-gradient(circle,rgba(79,70,229,0.12),transparent 70%); filter:blur(60px); pointer-events:none;"></div>
+          <div class="section-eyebrow" style="margin-bottom:20px;">Still deciding?</div>
+          <h2 style="font-size:clamp(26px,4vw,40px); font-weight:800; letter-spacing:-0.03em; margin-bottom:14px;">Start free for 14 days</h2>
+          <p style="font-size:17px; color:var(--text-secondary); max-width:460px; margin:0 auto 32px; line-height:1.7;">No credit card required. Full access to your chosen plan. Cancel any time from your dashboard.</p>
+          <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+            <a href="dashboard.html" class="btn btn-primary btn-lg">Start Free Trial</a>
+            <a href="https://wa.me/2349076880251" class="btn btn-ghost btn-lg">Talk to Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">Build<span>Ora</span></div>
+          <p>The all-in-one platform empowering entrepreneurs and creators to build, learn, connect, and grow.</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/buildora_67" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61590379353956" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/2349076880251" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="experts.html">Expert Marketplace</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="https://wa.me/2349076880251">WhatsApp</a></li>
+            <li><a href="mailto:hello@buildora.example">Email Us</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 BuildOra. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/pricing.js"></script>
+</body>
+</html>
